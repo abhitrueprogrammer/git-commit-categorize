@@ -3,7 +3,7 @@ using System.Security.Cryptography;
 using System.Text.Json;
 using Microsoft.ML;
 
-namespace GitCommitAnalyser
+namespace GitCommitAnalyser.Core
 {
     public class CommitMLData
     {
@@ -22,7 +22,7 @@ namespace GitCommitAnalyser
     }
 
 
-    internal class Analyser
+    public class Analyser
     {
         private const string FeaturesColumnName = "Features";
 

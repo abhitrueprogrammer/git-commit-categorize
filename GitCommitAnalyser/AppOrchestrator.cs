@@ -1,8 +1,5 @@
-using System;
-using System.IO;
-using System.Threading.Tasks;
 using Microsoft.ML;
-
+using GitCommitAnalyser.Core;
 namespace GitCommitAnalyser
 {
     public class AppOrchestrator
