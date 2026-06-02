@@ -6,3 +6,4 @@
 6. Add a CLI to input any text and classify it using the trained model.
 7. Change into a webserver, add a MCP that allows access to the endpoints
 8. Change endpoint calls to calls from https://github.com/microsoft/agent-framework
+9. maybe add tool calls too
